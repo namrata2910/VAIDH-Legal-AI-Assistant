@@ -1,0 +1,27 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "training_question_ids": [
+    "TR01",
+    "TR02",
+    "TR03",
+    "TR04",
+    "TR05",
+    "TR07",
+    "TR08"
+  ],
+  "validation_question_ids": [
+    "VA01",
+    "VA02",
+    "VA03"
+  ],
+  "training_rows": 42,
+  "validation_rows": 18,
+  "all_rows": 60,
+  "validation_mrr_at_5": {
+    "A": 0.611111111111111,
+    "B": 0.5277777777777778
+  },
+  "selected_configuration": "A",
+  "final_models_retrained_on_all_60_pairs": true,
+  "note": "Validation metrics select the configuration. Final model files are retrained on all 60 labelled pairs."
+}

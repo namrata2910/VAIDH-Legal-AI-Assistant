@@ -1,0 +1,11 @@
+{
+  "requested_pages": 9,
+  "processed_pages": 9,
+  "failures": [],
+  "review_required": [
+    "data/raw_pdfs/statute_contract_source_hi.pdf"
+  ],
+  "extractions_file": "C:\\Users\\NAMRATA\\Downloads\\Vaidh_Starter_Workspace\\vaidh_project\\artifacts\\task1\\document_extractions.jsonl",
+  "ocr_metrics_file": "C:\\Users\\NAMRATA\\Downloads\\Vaidh_Starter_Workspace\\vaidh_project\\artifacts\\task1\\ocr_metrics.json",
+  "duplicate_report_file": "C:\\Users\\NAMRATA\\Downloads\\Vaidh_Starter_Workspace\\vaidh_project\\artifacts\\task1\\duplicate_report.json"
+}

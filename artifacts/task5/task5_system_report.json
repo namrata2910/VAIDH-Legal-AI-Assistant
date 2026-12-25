@@ -1,0 +1,82 @@
+{
+  "input_record_count": 9,
+  "client_index_counts": {
+    "matter-a": 7,
+    "matter-b": 6
+  },
+  "client_isolation": {
+    "client_a_private_documents": [
+      "matter-a-petition",
+      "matter-a-response",
+      "matter-a-response"
+    ],
+    "client_b_private_documents": [
+      "matter-b-note",
+      "matter-b-response"
+    ],
+    "client_a_cannot_see_client_b": true,
+    "client_b_cannot_see_client_a": true,
+    "shared_documents_visible_to_both": true,
+    "passed": true
+  },
+  "document_level_access": {
+    "client_a_own_document_allowed": true,
+    "client_a_cannot_access_client_b_note": true,
+    "client_b_own_document_allowed": true,
+    "client_b_cannot_access_client_a_petition": true,
+    "passed": true
+  },
+  "version_comparison": {
+    "document_id": "matter-a-response",
+    "old_version": "v1",
+    "new_version": "v2",
+    "old_source": "data/matters/matter-a/response_v1.pdf",
+    "new_source": "data/matters/matter-a/response_v2.pdf",
+    "old_sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+    "new_sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+    "old_text_length": 856,
+    "new_text_length": 970,
+    "unified_diff": [
+      "--- response_v1",
+      "+++ response_v2",
+      "@@ -1,13 +1,14 @@",
+      "-HORIZON ASSEMBLIES - RESPONSE V1",
+      "-SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.",
+      "+HORIZON ASSEMBLIES - RESPONSE V2",
+      "+SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a ﬁled court document.",
+      " R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17",
+      " and invoice INV-2026-017 for INR 480,000.",
+      " R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on",
+      "-28 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.",
+      "+30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.",
+      " R3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and",
+      " ended the payment dispute. It denies the allegation that the certiﬁcate was demanded under",
+      " pressure.",
+      " R4. These are the respondent's assertions. This response contains no bank statement and",
+      " records no court ﬁnding resolving the conﬂicting accounts.",
+      "-R5. Internal matter reference: A-CEDAR-741. This is the initial response version for the",
+      "-assessment.",
+      "+R5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date",
+      "+stated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently",
+      "+establish that payment occurred."
+    ],
+    "interpretation": "The revised version changes the payment date stated in R2. The revised document does not independently establish payment."
+  },
+  "failure_simulation": {
+    "unknown_client_denied": true,
+    "missing_version_handled": true,
+    "missing_file_handled": true,
+    "passed": true
+  },
+  "latency_benchmark": {
+    "iterations": 5000,
+    "linear_lookup_seconds": 0.015543400077149272,
+    "indexed_lookup_seconds": 0.0016279000556096435,
+    "optimization": "Precomputed per-client document index"
+  },
+  "memory_measurement": {
+    "current_python_memory_bytes": 109339,
+    "peak_python_memory_bytes": 138694,
+    "measurement": "tracemalloc; Python allocations, not total process RAM"
+  }
+}

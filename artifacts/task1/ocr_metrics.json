@@ -1,0 +1,25 @@
+{
+  "normalisation": "collapse all whitespace runs to one space and trim ends",
+  "results": [
+    {
+      "document_id": "controlled-ocr-en",
+      "page": 1,
+      "language": "en",
+      "sample": "synthetic controlled scan",
+      "reference_characters_after_whitespace_normalisation": 318,
+      "predicted_characters_after_whitespace_normalisation": 318,
+      "cer_whitespace_normalised": 0.0,
+      "method": "tesseract_ocr"
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "page": 1,
+      "language": "hi",
+      "sample": "synthetic controlled scan",
+      "reference_characters_after_whitespace_normalisation": 307,
+      "predicted_characters_after_whitespace_normalisation": 308,
+      "cer_whitespace_normalised": 0.013029315960912053,
+      "method": "tesseract_ocr"
+    }
+  ]
+}

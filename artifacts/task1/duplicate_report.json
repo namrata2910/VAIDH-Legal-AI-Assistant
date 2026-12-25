@@ -1,0 +1,8 @@
+{
+  "original": "data/raw_pdfs/statute_contract_source_hi.pdf",
+  "alias": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+  "original_sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+  "alias_sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+  "byte_identical": true,
+  "decision": "same_content_duplicate"
+}

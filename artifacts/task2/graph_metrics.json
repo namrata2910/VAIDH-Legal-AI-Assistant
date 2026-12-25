@@ -1,0 +1,13 @@
+{
+  "graph_off": {
+    "Recall@5": 0.95,
+    "MRR@5": 0.85
+  },
+  "graph_on": {
+    "Recall@5": 0.95,
+    "MRR@5": 0.7333
+  },
+  "graph_weight": 0.003,
+  "graph_relation_used_for_expansion": "exact_shared_citation_alias",
+  "note": "Graph-on results use citation-neighbour expansion from the initial hybrid top-five. This is an experimental comparison, not a trained graph retriever."
+}

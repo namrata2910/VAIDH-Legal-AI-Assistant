@@ -1,0 +1,4647 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d4" for="node" attr.name="decision_date" attr.type="string" />
+  <key id="d3" for="node" attr.name="court" attr.type="string" />
+  <key id="d2" for="node" attr.name="document_type" attr.type="string" />
+  <key id="d1" for="node" attr.name="title" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="sc-012e230ed552c956">
+      <data key="d0">document</data>
+      <data key="d1">State Of Punjab And Ors. vs Gamdoor Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-08-05</data>
+    </node>
+    <node id="family::family-c571e9f6cbbf53eb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="court::Supreme Court of India">
+      <data key="d0">court</data>
+    </node>
+    <node id="type::judgment">
+      <data key="d0">document_type</data>
+    </node>
+    <node id="sc-02cb57b113ddae02">
+      <data key="d0">document</data>
+      <data key="d1">U.P. Sales Tax Service Association vs Taxation Bar Association, Agra &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1995-09-01</data>
+    </node>
+    <node id="family::family-33e1f2303dc90777">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-03d72be4fab2889e">
+      <data key="d0">document</data>
+      <data key="d1">Anz Grindlays Bank Limited &amp; Ors., Etc vs Directorate Of Enforcement &amp; Ors., Etc</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2005-05-05</data>
+    </node>
+    <node id="family::family-8af613e8043afb21">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-04aa1bcb8d622040">
+      <data key="d0">document</data>
+      <data key="d1">Amar Krishna Ghose vs Life Insurance Corporation Of India &amp; ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1972-11-14</data>
+    </node>
+    <node id="family::family-944b723c7f066c92">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-053834f2b5372087">
+      <data key="d0">document</data>
+      <data key="d1">Ram Saran Lall And Others vs Mst. Domini Kuer And Others</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1961-04-27</data>
+    </node>
+    <node id="family::family-4e655fc38bcb1296">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-05ba6395aafad5d9">
+      <data key="d0">document</data>
+      <data key="d1">Sompal Singh vs Sunil Rathi &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2004-11-03</data>
+    </node>
+    <node id="family::family-b25b63a33569035a">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-063a67367afddce7">
+      <data key="d0">document</data>
+      <data key="d1">The State Of Andhra Pradesh vs B. Ranga Reddy (D) By L.R.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2019-08-09</data>
+    </node>
+    <node id="family::family-13fa51170921fcb7">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-06e98281786c17f0">
+      <data key="d0">document</data>
+      <data key="d1">The State Of Punjab vs Surja Ram</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1995-08-09</data>
+    </node>
+    <node id="family::family-91d96c2fa6dbc7fc">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-073574ab2cfb2aae">
+      <data key="d0">document</data>
+      <data key="d1">Joint Commercial Officer, Division ... vs Spencer &amp; Co. Etc. Etc</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1975-05-02</data>
+    </node>
+    <node id="family::family-61f4da31d9d2d326">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-0db03f48d24ec189">
+      <data key="d0">document</data>
+      <data key="d1">Rural Litigation And Entitlement ... vs State Of U.P. And Others</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1991-04-30</data>
+    </node>
+    <node id="family::family-84338703393c6925">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-0e410fd32f88f37a">
+      <data key="d0">document</data>
+      <data key="d1">Muthuramalingam &amp; Ors vs State Rep.By Insp.Of Police</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2016-12-09</data>
+    </node>
+    <node id="family::family-c81860873d9aa7cf">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-0e96f9608e11acb1">
+      <data key="d0">document</data>
+      <data key="d1">Narayan Chetanram Chaudhary &amp; Anr vs State Of Maharashtra</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2000-09-05</data>
+    </node>
+    <node id="family::family-afd8043f688b4e50">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-0ec834ea4103d039">
+      <data key="d0">document</data>
+      <data key="d1">Amrit Lal Gupta vs Smt. Budhwanti</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1989-12-01</data>
+    </node>
+    <node id="family::family-373b4df3a16327d6">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-0edf5ac18a05548e">
+      <data key="d0">document</data>
+      <data key="d1">Binoy Kumar Mishra vs State Of Jharkhand And Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2017-03-31</data>
+    </node>
+    <node id="family::family-4b871fdcad340555">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1092492e858b2ace">
+      <data key="d0">document</data>
+      <data key="d1">Surya Kant Roy vs Imamul Hai Khan</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1975-03-12</data>
+    </node>
+    <node id="family::family-477ff05ee4f654cb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-10cf092d7ab21198">
+      <data key="d0">document</data>
+      <data key="d1">State Of Gujarat And Anr vs Hon'Ble High Court Of Gujarat</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1998-09-24</data>
+    </node>
+    <node id="family::family-b1350036e3e1e211">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-121050e87c0964eb">
+      <data key="d0">document</data>
+      <data key="d1">State Of Haryana Etc. Etc vs Shamsher Jang Bahadur Etc. Etc</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1972-04-19</data>
+    </node>
+    <node id="family::family-6e808f497e685df6">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-122e8bffe47141a6">
+      <data key="d0">document</data>
+      <data key="d1">Maharashtra Girni Kamgar Union vs S. Bhattacharji And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1999-08-31</data>
+    </node>
+    <node id="family::family-4190836a91a18b26">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-12c2883efa0b77c4">
+      <data key="d0">document</data>
+      <data key="d1">Smt. Aslhing @ Lhingjanong vs L.S. John &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1983-11-22</data>
+    </node>
+    <node id="family::family-d978821fc08970e4">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-12cb93e0f0bcbd28">
+      <data key="d0">document</data>
+      <data key="d1">United Bank Of India vs Sh. Naresh Kumar And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-09-18</data>
+    </node>
+    <node id="family::family-1af65b5a2ce293cd">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-12cdd066553770a3">
+      <data key="d0">document</data>
+      <data key="d1">Commissioner Of Sales Tax vs Northern Railway Catering Department ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1994-07-14</data>
+    </node>
+    <node id="family::family-e48976dafd3838e8">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-135197778d294a19">
+      <data key="d0">document</data>
+      <data key="d1">Sri Srinivas K Gouda vs Karnataka Institute Of Medical ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2021-10-08</data>
+    </node>
+    <node id="family::family-e92d50130991c259">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-136cc12d6adecfe4">
+      <data key="d0">document</data>
+      <data key="d1">The Technological Institute Of ... vs Workmen And Ors.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1972-03-08</data>
+    </node>
+    <node id="family::family-dacf4706b6cc6916">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-14016f7bd976de2b">
+      <data key="d0">document</data>
+      <data key="d1">Veekay Papers vs Commissioner Of C. Ex., Mumbai</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2003-10-15</data>
+    </node>
+    <node id="family::family-3d9288f151ca8788">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1547e33699e24c0a">
+      <data key="d0">document</data>
+      <data key="d1">Vijay Pullarwr vs Hanuman Deostan</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2018-11-16</data>
+    </node>
+    <node id="family::family-062006e9b68eb783">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-169e9596b5d8ba4a">
+      <data key="d0">document</data>
+      <data key="d1">Ram Singh &amp; Ors vs Uoi</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2015-03-17</data>
+    </node>
+    <node id="family::family-cd0652461d7c9736">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-178004e364ede1c0">
+      <data key="d0">document</data>
+      <data key="d1">Chandi Puliya vs The State Of West Bengal</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2022-12-12</data>
+    </node>
+    <node id="family::family-04ccc1243f7da3bf">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-17f25b146e024a1d">
+      <data key="d0">document</data>
+      <data key="d1">Maqbool vs The State Of Uttar Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2018-09-07</data>
+    </node>
+    <node id="family::family-38a580fc1458b546">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1834b6bd92570f3f">
+      <data key="d0">document</data>
+      <data key="d1">State Of Rajasthan And Ors vs Gotan Lime Stone Khanij Udyog And Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2016-01-20</data>
+    </node>
+    <node id="family::family-447313ed3f5100bf">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1960f26d3bf0e07d">
+      <data key="d0">document</data>
+      <data key="d1">A. Raja vs D. Kumar</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2025-05-06</data>
+    </node>
+    <node id="family::family-93fb8b66bfe033f8">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1b274f17b9d58518">
+      <data key="d0">document</data>
+      <data key="d1">V.S. Palanichamy Chettiar Firm vs C. Alagappan &amp; Another</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1999-02-03</data>
+    </node>
+    <node id="family::family-24c10e53ca5af7af">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1cb9c27fb7eb900f">
+      <data key="d0">document</data>
+      <data key="d1">Chinnathayi Alias Veeralakshmi vs Kulasekara Pandiya Naickerand ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1951-12-14</data>
+    </node>
+    <node id="family::family-07ff3d2d8155b53c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1da184e935e6e527">
+      <data key="d0">document</data>
+      <data key="d1">Somnath Rath vs Bikram K. Arukh &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1999-09-14</data>
+    </node>
+    <node id="family::family-be3d05702483b2ff">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1de9278f634d1c5c">
+      <data key="d0">document</data>
+      <data key="d1">Karnal Distillery Co. Ltd vs State Of Haryana And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1969-10-16</data>
+    </node>
+    <node id="family::family-cbd21ae74d7a7188">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1ec802041ee41294">
+      <data key="d0">document</data>
+      <data key="d1">Jalandhar Improvement Trust vs Sampuran Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1999-04-01</data>
+    </node>
+    <node id="family::family-204a1bdc9cbf1225">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-1efc9b85b708eafe">
+      <data key="d0">document</data>
+      <data key="d1">Laxmidas Dahyabhai Kabarwala vs Nanabhai Chunilal Kabarwala And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1963-03-27</data>
+    </node>
+    <node id="family::family-8222d07868ebbbaa">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2051a6773037da41">
+      <data key="d0">document</data>
+      <data key="d1">Ram Swarup vs The State Of Haryana</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1976-08-09</data>
+    </node>
+    <node id="family::family-4c1f0295a5111ad8">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-20b8205f2493d30c">
+      <data key="d0">document</data>
+      <data key="d1">Central Bank Of India vs Ravindra And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2001-10-18</data>
+    </node>
+    <node id="family::family-282ac0dbe7850928">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-21e75a2f99f45d2b">
+      <data key="d0">document</data>
+      <data key="d1">M/S Tashi Delek Gaming Solutions Ltd. &amp; ... vs State Of Karnataka &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2005-12-08</data>
+    </node>
+    <node id="family::family-4b8e5e3ccae6b48a">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-22401d5b3dc3d213">
+      <data key="d0">document</data>
+      <data key="d1">Mahesh Balmiki @ Munna vs State Of Madhya Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1999-08-27</data>
+    </node>
+    <node id="family::family-e586a7ef98e016c2">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2438a5933b0f5db1">
+      <data key="d0">document</data>
+      <data key="d1">Oil &amp; Natural Gas Corporation Ltd vs Saw Pipes Ltd</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2003-04-17</data>
+    </node>
+    <node id="family::family-9eae361f9632a3ef">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-26a337c9b53ca89f">
+      <data key="d0">document</data>
+      <data key="d1">Mohd.Ismail vs Dinkar Vinayakrao Dorlikar</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-10-28</data>
+    </node>
+    <node id="family::family-db098eeb45088985">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-26aa2adfaf277f30">
+      <data key="d0">document</data>
+      <data key="d1">Maula Bux vs Union Of India (Uoi)</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1969-08-19</data>
+    </node>
+    <node id="family::family-0c1ed13a09bc2452">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-26e80994d2da2feb">
+      <data key="d0">document</data>
+      <data key="d1">Mohd. Akbar vs Ashok Sahu &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2015-02-27</data>
+    </node>
+    <node id="family::family-6838e0e047a31409">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2844eb1ef658b157">
+      <data key="d0">document</data>
+      <data key="d1">U.P. State Textile Corporation Ltd vs P.C. Chaturvedi And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2005-10-03</data>
+    </node>
+    <node id="family::family-04bc7115a5805daf">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-297ba067389dcb58">
+      <data key="d0">document</data>
+      <data key="d1">Municipal Board, Nainital &amp; Anr vs Brij Mohan Chandra &amp;</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1970-10-26</data>
+    </node>
+    <node id="family::family-c9eae3239a87094f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2a0201a6338e4e2f">
+      <data key="d0">document</data>
+      <data key="d1">M/S Deep Industries Ltd. vs Oil And Natural Gas Corporation Ltd.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2019-11-28</data>
+    </node>
+    <node id="family::family-8d7e404719b57e7b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2a075babd77bd9db">
+      <data key="d0">document</data>
+      <data key="d1">R. Suseela Devi vs Kerala Public Service Commission &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1998-02-12</data>
+    </node>
+    <node id="family::family-d7cbcdbc6bf5e965">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2a265e44ec2ea1e3">
+      <data key="d0">document</data>
+      <data key="d1">Kumar Padma Prasad vs Union Of India And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1992-03-10</data>
+    </node>
+    <node id="family::family-2c6fd4e65916aba4">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2b3e2b5c6ec9be76">
+      <data key="d0">document</data>
+      <data key="d1">P.C. Jain vs R.P. Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2024-01-29</data>
+    </node>
+    <node id="family::family-efe5bbcaad291d87">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2b81e6d39b3451b3">
+      <data key="d0">document</data>
+      <data key="d1">A.L.Kalara vs The Project &amp; Equipment Corporation Of ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1984-05-01</data>
+    </node>
+    <node id="family::family-c05fc5abaaa2c70a">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2d3414eba53966c4">
+      <data key="d0">document</data>
+      <data key="d1">Jugal Kishore vs Dhanno Devi (Dead) By L.Rs</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1973-08-13</data>
+    </node>
+    <node id="family::family-9ff5358b456ee369">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-2d4273484f64a479">
+      <data key="d0">document</data>
+      <data key="d1">S. Rajendran vs Union Of India &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1998-02-11</data>
+    </node>
+    <node id="family::family-9ab573f6204a16d3">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-34cf2d9d6f1b0f8b">
+      <data key="d0">document</data>
+      <data key="d1">Raj Kumar Singh vs Union Of India &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-01-27</data>
+    </node>
+    <node id="family::family-149012d07f6d84a6">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-354d1a8b8e2589ce">
+      <data key="d0">document</data>
+      <data key="d1">Kotak &amp; Co vs State Of U.P</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1987-01-08</data>
+    </node>
+    <node id="family::family-e448b4f5f71ca7a0">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-358df3d6a9c07d49">
+      <data key="d0">document</data>
+      <data key="d1">State Of Punjab &amp; Anr vs Harbhajan Kaur</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-01-21</data>
+    </node>
+    <node id="family::family-635ae406deb13e53">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-3654c4d3fa93d4e0">
+      <data key="d0">document</data>
+      <data key="d1">Mumtaz Hussatn Ansari vs State Of U.P. &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1984-03-21</data>
+    </node>
+    <node id="family::family-77f1c853ee754920">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-37df8697744a7654">
+      <data key="d0">document</data>
+      <data key="d1">Abdul Ghani vs State Of Jammu &amp; Kashmir</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1970-12-18</data>
+    </node>
+    <node id="family::family-4ce47585bb5fb558">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-381db82d6650ddac">
+      <data key="d0">document</data>
+      <data key="d1">Employers In Relation To The Bhowra ... vs Their Workmen</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1962-01-30</data>
+    </node>
+    <node id="family::family-a064b5f73baa7c54">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-3a198d7584b7545f">
+      <data key="d0">document</data>
+      <data key="d1">Nawal Kishore Sharma vs Union Of India Government Of India ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2021-02-10</data>
+    </node>
+    <node id="family::family-de380d5fffdebb98">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-3b2d22cf8b9a21df">
+      <data key="d0">document</data>
+      <data key="d1">Maheshkumar Chandulal Patel vs The State Of Gujarat</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2024-08-14</data>
+    </node>
+    <node id="family::family-d663e2a7703e2580">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-3b64a42b7b85a81f">
+      <data key="d0">document</data>
+      <data key="d1">S. Vallinayagam &amp; Ors vs Luke Stephen &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-10-23</data>
+    </node>
+    <node id="family::family-1969a88ec8d17121">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-3b7650ffed923dad">
+      <data key="d0">document</data>
+      <data key="d1">Delhi Race Club (1940) Ltd vs The State Of Uttar Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2024-08-23</data>
+    </node>
+    <node id="family::family-9f04ace620496435">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-3ba986ebae54f908">
+      <data key="d0">document</data>
+      <data key="d1">Muthu Kutty And Anr vs State By Inspector Of Police, Tamil Nadu</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2004-11-19</data>
+    </node>
+    <node id="family::family-e387a0434d57cb4c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-3d1c9536d8a3cea7">
+      <data key="d0">document</data>
+      <data key="d1">Oriental Insurance Co. Ltd vs M/S. Ozma Shipping Company &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-08-25</data>
+    </node>
+    <node id="family::family-6a7c5d0ffbdcff3e">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-40a1fbc7a3ad7960">
+      <data key="d0">document</data>
+      <data key="d1">T.V. Usman vs Food Inspector, Tellicherry ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1994-01-25</data>
+    </node>
+    <node id="family::family-035bb86749fc2c7b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-41661940a7a83d7e">
+      <data key="d0">document</data>
+      <data key="d1">Kamal vs Gajraj</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2023-02-14</data>
+    </node>
+    <node id="family::family-d9368a55cb49701e">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-42506a862dfcd5c0">
+      <data key="d0">document</data>
+      <data key="d1">Tek Chand vs Sat Narayan</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1989-09-14</data>
+    </node>
+    <node id="family::family-fe3b2f067919b0a1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-42b9b347d56b24dd">
+      <data key="d0">document</data>
+      <data key="d1">Hari Chand @ Harish Chandra vs Shri Daulat Ram</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1986-10-15</data>
+    </node>
+    <node id="family::family-1949ab53000a610b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-43060627b0d7036c">
+      <data key="d0">document</data>
+      <data key="d1">Sayarabano @ Sultanabegum vs State Of Maharashtra</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2007-02-08</data>
+    </node>
+    <node id="family::family-1f1c29753a9cc539">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-430cbbfc8b684cc6">
+      <data key="d0">document</data>
+      <data key="d1">Daulat Ram vs State Of Punjab</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1962-01-25</data>
+    </node>
+    <node id="family::family-fe145dcb4ba94819">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-432f0dc2e8c9e8d7">
+      <data key="d0">document</data>
+      <data key="d1">Bhagirath vs The State Of Madhya Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2018-10-23</data>
+    </node>
+    <node id="family::family-5f11339543f02ed9">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-43ccc98208e4efed">
+      <data key="d0">document</data>
+      <data key="d1">Sukhpal Singh vs Nct Of Delhi</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2024-05-07</data>
+    </node>
+    <node id="family::family-cd6fe3cd22b0ee81">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4410cd6b41ac8e02">
+      <data key="d0">document</data>
+      <data key="d1">State Of Jammu &amp; Kashmir vs Dr. Ashok Kumar Gupta &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-01-11</data>
+    </node>
+    <node id="family::family-1e8eed677114aedb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-446023d711218a86">
+      <data key="d0">document</data>
+      <data key="d1">Ramakant Rai vs Madan Rai And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2003-09-26</data>
+    </node>
+    <node id="family::family-ad2f0e888862bfde">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-447ad839663d4c81">
+      <data key="d0">document</data>
+      <data key="d1">K. V. Rajalakshmiah Setty &amp; Anr vs State Of Mysore And Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1966-11-07</data>
+    </node>
+    <node id="family::family-97d2548b8820f039">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-45e5c37cca63743f">
+      <data key="d0">document</data>
+      <data key="d1">Competition Commission Of India vs Steel Authority Of India &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2010-09-09</data>
+    </node>
+    <node id="family::family-1147a3407225da31">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-46177ea269acd6e5">
+      <data key="d0">document</data>
+      <data key="d1">R. Rajagopal Reddy And Ors. (Deceased By ... vs Padmini Chandrasekharan (Deceased By ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1995-01-31</data>
+    </node>
+    <node id="family::family-8bcf69b159bb1266">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-47ef6a394bc14324">
+      <data key="d0">document</data>
+      <data key="d1">Johri Lal (H.U.F.), Agra vs The Commissioner Of Income Tax</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1973-02-09</data>
+    </node>
+    <node id="family::family-697f47e96cb92bf1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-489a41bc1d709516">
+      <data key="d0">document</data>
+      <data key="d1">Parme Hansda And Another vs State Of Bihar (Now Jharkhand)</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2006-11-22</data>
+    </node>
+    <node id="family::family-a54ec977d882dd4c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-491652019c7805b9">
+      <data key="d0">document</data>
+      <data key="d1">Anup Singh And Others vs State Of Himachal Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1995-02-07</data>
+    </node>
+    <node id="family::family-d78bd1b405f0bf23">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-49675dacf74aceb9">
+      <data key="d0">document</data>
+      <data key="d1">Ram Lal And Anr. vs State Of Punjab</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1988-01-14</data>
+    </node>
+    <node id="family::family-043cb1a71bebf16e">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4ac8e2ee879b7a76">
+      <data key="d0">document</data>
+      <data key="d1">C.I.T. Bihar &amp; Orissa, Patna vs Maharaj Kumar Kaml Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1973-02-13</data>
+    </node>
+    <node id="family::family-0c3b5e3b33943795">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4b46818ade686364">
+      <data key="d0">document</data>
+      <data key="d1">Arjan Singh vs Punit Ahluwalia &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-05-14</data>
+    </node>
+    <node id="family::family-702198830cce9d5d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4baca4dc8846854a">
+      <data key="d0">document</data>
+      <data key="d1">State Of Madras vs M.R. Krishnaswami Naidu And Ors., Etc.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1970-04-14</data>
+    </node>
+    <node id="family::family-f6075be93793d613">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4c4284c9c3e39208">
+      <data key="d0">document</data>
+      <data key="d1">Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1988-03-24</data>
+    </node>
+    <node id="family::family-fe403131206b33ed">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4c8cace8cb9f9370">
+      <data key="d0">document</data>
+      <data key="d1">Dipika Jagatram Sahani vs Union Of India</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2021-01-13</data>
+    </node>
+    <node id="family::family-fafe7d6096376d4c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4ce7ce195c885463">
+      <data key="d0">document</data>
+      <data key="d1">Jeetendra S/O Late Kirtichand Borade vs The State Of Madhya Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2020-03-18</data>
+    </node>
+    <node id="family::family-6fc05dba668e90d9">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4e616e891a724755">
+      <data key="d0">document</data>
+      <data key="d1">Fulchand Munda vs State Of Bihar &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-01-24</data>
+    </node>
+    <node id="family::family-a5543b1234206ae5">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-4fc4925dc9342cd1">
+      <data key="d0">document</data>
+      <data key="d1">Balla Ram (Dead) By Lrs. And Ors vs Phoola (Dead) By Lrs. And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2002-11-27</data>
+    </node>
+    <node id="family::family-ec15b17c893418dc">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-51146cb6f2d4a901">
+      <data key="d0">document</data>
+      <data key="d1">Deena (Dead) Through Lrs vs Bharat Singh (Dead) Thr. Lrs. &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2002-07-29</data>
+    </node>
+    <node id="family::family-e7d1d0aa129a7da1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-522c4e8ebed0b815">
+      <data key="d0">document</data>
+      <data key="d1">State Of Orissa vs Dr. (Miss) Binapani Dei &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1967-02-07</data>
+    </node>
+    <node id="family::family-6f7fd1b26ef47455">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-52db978f071281c1">
+      <data key="d0">document</data>
+      <data key="d1">Bhawarlal Bhandari vs Universal Heavy Mechanical Lifting ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1998-12-04</data>
+    </node>
+    <node id="family::family-3fb66a970bd0bedb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-54f916645c0d5bcb">
+      <data key="d0">document</data>
+      <data key="d1">State Of Rajasthan vs Naresh @ Ram Naresh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-08-26</data>
+    </node>
+    <node id="family::family-edf7803eff9b4c4b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-556f92287b650943">
+      <data key="d0">document</data>
+      <data key="d1">Delhi Cloth &amp; General Mills Co. Ltd vs Chief Commissioner, Delhi &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1969-09-11</data>
+    </node>
+    <node id="family::family-3d0f4d6b9dc33d1f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-55e8b8c461ddc63e">
+      <data key="d0">document</data>
+      <data key="d1">Mahabir Vegetable Oils Pvt. Ltd. &amp; Anr vs State Of Haryana &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2006-03-10</data>
+    </node>
+    <node id="family::family-55dae5f33de0f96d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-5822ab75c111fb07">
+      <data key="d0">document</data>
+      <data key="d1">Mohan, Yashin, Duli Chand, Balbir Singh vs State Of Rajasthan</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-01-15</data>
+    </node>
+    <node id="family::family-b7e35d91a2226c69">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-5b4ae2bc6f0275a1">
+      <data key="d0">document</data>
+      <data key="d1">Municipal Council, Raghogarh . vs National Fertilizer Ltd. .</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2018-01-30</data>
+    </node>
+    <node id="family::family-11edc6cbca692465">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-6131dc71b666e8d9">
+      <data key="d0">document</data>
+      <data key="d1">Vasanti Bhat vs Premlata A Agarwal &amp; Anr Etc</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2012-11-22</data>
+    </node>
+    <node id="family::family-5470a8984be538ff">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-63668197c74aa708">
+      <data key="d0">document</data>
+      <data key="d1">Union Of India vs Anup Kumar Roy</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2006-07-19</data>
+    </node>
+    <node id="family::family-4c1f0b0c3734ecf5">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-649bcb272dd36a69">
+      <data key="d0">document</data>
+      <data key="d1">Indian Thermal Power Ltd. Etc. Etc vs State Of M.P. And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2000-02-16</data>
+    </node>
+    <node id="family::family-bfe866159cbd524f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-64aee658f87c97d9">
+      <data key="d0">document</data>
+      <data key="d1">Babu Singh &amp; Ors vs Ram Sahai @ Ram Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-04-30</data>
+    </node>
+    <node id="family::family-02ec2c64ac467217">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-6bad088d09bc41c0">
+      <data key="d0">document</data>
+      <data key="d1">M.P. Oil Extraction And Anr. Etc vs State Of Madhya Pradesh And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-07-09</data>
+    </node>
+    <node id="family::family-d5356be440a2bd08">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-6c774abd9f389916">
+      <data key="d0">document</data>
+      <data key="d1">Oriental Insurance Co Ltd vs Baby Radhika Gupta And Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2017-03-09</data>
+    </node>
+    <node id="family::family-047c225382520c13">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-6d3bed30d71b7af9">
+      <data key="d0">document</data>
+      <data key="d1">State Of U.P vs Raj Narain &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1975-01-24</data>
+    </node>
+    <node id="family::family-aa9019c8a9bbe36f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-6e67584e2c0476ab">
+      <data key="d0">document</data>
+      <data key="d1">Gauri Shanker vs State Of Rajasthan</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2015-04-16</data>
+    </node>
+    <node id="family::family-d431ef773c46bae1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-71a194b827fe7b96">
+      <data key="d0">document</data>
+      <data key="d1">Bombay Stock Exchange vs Jaya I. Shah &amp; Another</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2003-10-17</data>
+    </node>
+    <node id="family::family-76883bf2854a2208">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-72640f65edb3c317">
+      <data key="d0">document</data>
+      <data key="d1">State Of Kerala vs A.B. Abdul Khadir &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1969-07-30</data>
+    </node>
+    <node id="family::family-f4259ab254d9d6b5">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-737608da632f41d1">
+      <data key="d0">document</data>
+      <data key="d1">Board Of Trustees Of Port Of Kandla vs Hargovind Jasraj &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2013-01-09</data>
+    </node>
+    <node id="family::family-ab22d093a3039d74">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-73f8e5040cbd8f39">
+      <data key="d0">document</data>
+      <data key="d1">C.K.Sasankan vs Dhanalakshmi Bank Ltd</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-02-27</data>
+    </node>
+    <node id="family::family-516119d17d5c3806">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-74f1b1c23655d62b">
+      <data key="d0">document</data>
+      <data key="d1">The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2023-04-17</data>
+    </node>
+    <node id="family::family-4f8ab34353377c78">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-7835dd492dc29ea8">
+      <data key="d0">document</data>
+      <data key="d1">S. N. Namasivayam Chettiar vs The Commissioner Of ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1960-02-03</data>
+    </node>
+    <node id="family::family-f006e86bb1af5a8e">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-796c056cd27c4167">
+      <data key="d0">document</data>
+      <data key="d1">Fateh Chand vs Balkishan Das</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1963-01-15</data>
+    </node>
+    <node id="family::family-48d44e95f30ff85b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-7999f6858ead3c76">
+      <data key="d0">document</data>
+      <data key="d1">M.A. Antony @ Antappan vs State Of Kerala</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2018-12-12</data>
+    </node>
+    <node id="family::family-3154c93a1c815709">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-79a891c57de78137">
+      <data key="d0">document</data>
+      <data key="d1">Bhimanagouda Basanagouda Patil vs Mohammad Gudusaheb</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2003-02-17</data>
+    </node>
+    <node id="family::family-1914d06c3ba020e2">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-7d10951f74793108">
+      <data key="d0">document</data>
+      <data key="d1">State Of Madhya Pradesh And Anr vs G.S. Dall And Flour Mills</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1990-09-19</data>
+    </node>
+    <node id="family::family-f886d3900d1edfb8">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-7e4e483983b04ca5">
+      <data key="d0">document</data>
+      <data key="d1">Maula Bux vs Union Of India</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1969-08-19</data>
+    </node>
+    <node id="sc-7eef5ddd467efa71">
+      <data key="d0">document</data>
+      <data key="d1">Mohit Kumar vs The State Of Uttar Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2025-05-15</data>
+    </node>
+    <node id="family::family-e9835ee255c1e017">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-80c1d776f0a6abcd">
+      <data key="d0">document</data>
+      <data key="d1">State Of Kerala And Anr. Etc. Etc. vs M/S Rds Project Limited And Ors. Etc. ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2020-09-22</data>
+    </node>
+    <node id="family::family-f0caf9530048b9e0">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-841115f3402044c3">
+      <data key="d0">document</data>
+      <data key="d1">Mahabir Prasad Jalan &amp; Anr vs Satish Deora</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-04-13</data>
+    </node>
+    <node id="family::family-94df99f2ae5c3c56">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-848108945888821c">
+      <data key="d0">document</data>
+      <data key="d1">Angad vs State Of Maharashtra</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1980-12-17</data>
+    </node>
+    <node id="family::family-7bbf4b6fb690d0a4">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-86d9d750cf82d93e">
+      <data key="d0">document</data>
+      <data key="d1">Ramesh Vithal Patil vs State Of Karnataka &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2014-03-31</data>
+    </node>
+    <node id="family::family-5ccc5f0658efec4c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-86e9022359dc9d22">
+      <data key="d0">document</data>
+      <data key="d1">Alok Kumar Pandit vs State Of Assam &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2012-11-26</data>
+    </node>
+    <node id="family::family-846eb56ba43152b7">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-887310f2dedf93c5">
+      <data key="d0">document</data>
+      <data key="d1">Pyare Lal Etc vs New Delhi Municipal Committee &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1967-04-20</data>
+    </node>
+    <node id="family::family-66e24210c6a68a87">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8ae59f167058b911">
+      <data key="d0">document</data>
+      <data key="d1">Yunus (Baboobhai) A. Hamid Padvekar vs State Of Maharashtra &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-01-28</data>
+    </node>
+    <node id="family::family-f061f794326c98b1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8b297da4fe15b962">
+      <data key="d0">document</data>
+      <data key="d1">Inder Pal Yadav And Ors. Etc vs Union Of India And Ors Etc</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1985-04-18</data>
+    </node>
+    <node id="family::family-423ae8377f9518c3">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8b9e5a05744ade23">
+      <data key="d0">document</data>
+      <data key="d1">Mangoo Singh vs The Election Tribunal, Bareillyand ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1957-09-17</data>
+    </node>
+    <node id="family::family-d58cf08d6e348414">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8c23f0e01f50ed3a">
+      <data key="d0">document</data>
+      <data key="d1">Alapati Venkata Satyanarayana Murthy ... vs State Of A.P.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1994-04-28</data>
+    </node>
+    <node id="family::family-492ba2f03805e511">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8dc1834aef48911f">
+      <data key="d0">document</data>
+      <data key="d1">Gujarat Electricity Board vs Ahmedabad Electricity Co. Ltd. &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1973-11-28</data>
+    </node>
+    <node id="family::family-7924c3e82fdc2b42">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8e7a4911b7f0afcb">
+      <data key="d0">document</data>
+      <data key="d1">U.P. State Road Transport Corporation vs Vinod Kumar</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2007-12-06</data>
+    </node>
+    <node id="family::family-40d6820c7e465636">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8ee974432a0f79f8">
+      <data key="d0">document</data>
+      <data key="d1">Durga Prasad vs Narayan Ram Chandaani (D) Thr. Lr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2017-02-07</data>
+    </node>
+    <node id="family::family-a87146102a3cc8d2">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-8fcec41b4f558d04">
+      <data key="d0">document</data>
+      <data key="d1">Satyabrata Ghose vs Mugneeram Bangur &amp; Co., And Another</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1953-11-16</data>
+    </node>
+    <node id="family::family-bf43129ed0d3f62b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-90582fc2ad6db247">
+      <data key="d0">document</data>
+      <data key="d1">Asokan vs State Rep. By Public Prosecutor, Madras</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2000-04-05</data>
+    </node>
+    <node id="family::family-cf204b92478f3470">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-906aa2ec9b8dc3e1">
+      <data key="d0">document</data>
+      <data key="d1">Tanzeem-E-Sufia vs Bibi Haliman And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2002-09-03</data>
+    </node>
+    <node id="family::family-e7ae924eac31501f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-907a771e392fee2e">
+      <data key="d0">document</data>
+      <data key="d1">Central Bank Of India vs Ravindra &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1995-05-07</data>
+    </node>
+    <node id="sc-926aac1e61c2f92a">
+      <data key="d0">document</data>
+      <data key="d1">Martin F. D' Souza vs Mohd. Ishfaq</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-02-17</data>
+    </node>
+    <node id="family::family-89e8f93779d5081c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-94205463079cfd7d">
+      <data key="d0">document</data>
+      <data key="d1">Indian Airlines Ltd. vs Samaresh Bhowmick &amp; Ors.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1999-05-14</data>
+    </node>
+    <node id="family::family-880e1d76319d2fe7">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-946c937036e385c0">
+      <data key="d0">document</data>
+      <data key="d1">Arjun vs State Of Maharashtra</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2012-05-03</data>
+    </node>
+    <node id="family::family-9cf7621a08f2703b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-9542537a407d3e83">
+      <data key="d0">document</data>
+      <data key="d1">Sheonath vs The State Of Uttar Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1969-10-15</data>
+    </node>
+    <node id="family::family-21fcce63928df1c0">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-9675015a9a3e2793">
+      <data key="d0">document</data>
+      <data key="d1">Anil Bhavarlal Jain vs The State Of Maharashtra</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2024-12-20</data>
+    </node>
+    <node id="family::family-9b1785be0ceb062f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-96d91d8dae4d3b09">
+      <data key="d0">document</data>
+      <data key="d1">Vidyawati vs Man Mohan &amp; Others</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1995-05-01</data>
+    </node>
+    <node id="family::family-6838e7bda5c65ea6">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-97030ed89bea713d">
+      <data key="d0">document</data>
+      <data key="d1">Wahid vs State Govt. Of Nct Of Delhi</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2025-02-04</data>
+    </node>
+    <node id="family::family-6eafeab3088165a4">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-98c46cba27e0e078">
+      <data key="d0">document</data>
+      <data key="d1">Indira Jaising vs Supreme Court Of India Through ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2023-05-12</data>
+    </node>
+    <node id="family::family-53abb9342bfa97ba">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-992b890930eeaa89">
+      <data key="d0">document</data>
+      <data key="d1">Satish Dubey vs State Of Uttar Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2002-11-13</data>
+    </node>
+    <node id="family::family-3dab8ff8d37b63e8">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-9d4b1622c4a5b360">
+      <data key="d0">document</data>
+      <data key="d1">Raja Ganga Pratap Singh vs The Allahabad Bank Ltd., Lucknow</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1957-01-22</data>
+    </node>
+    <node id="family::family-162890838a8ce9b4">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-9db6504df9ff1220">
+      <data key="d0">document</data>
+      <data key="d1">Hanuman Jute Mills vs Amin Das And Anr.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1953-05-28</data>
+    </node>
+    <node id="family::family-74428af6df4b5cf3">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-9de7c5544a4ee0aa">
+      <data key="d0">document</data>
+      <data key="d1">The Union Of India &amp; Ors vs D. Mohan &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1995-02-01</data>
+    </node>
+    <node id="family::family-4dde6e1810bfa9bb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a046ebbcd23379ee">
+      <data key="d0">document</data>
+      <data key="d1">M/S Ramchandra Rexines (P) Ltd And Ors vs Commissioner Of Central Excise ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2015-08-28</data>
+    </node>
+    <node id="family::family-418eb6769094038f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a0a27618ff179612">
+      <data key="d0">document</data>
+      <data key="d1">Commissioner Of Expenditure Tax, ... vs Shri Pvg Raju, Rajah Of Vizianagaram</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1975-09-29</data>
+    </node>
+    <node id="family::family-ff04dbdd00df1c0f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a135668a5eb32df6">
+      <data key="d0">document</data>
+      <data key="d1">Pramod Lahudas Meshram vs State Of Maharashtra &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-09-11</data>
+    </node>
+    <node id="family::family-7081fbc201bac160">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26">
+      <data key="d0">document</data>
+      <data key="d1">M/S. Kailash Nath Associates vs Delhi Development Authority &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2015-01-09</data>
+    </node>
+    <node id="family::family-a330c08ff684ecce">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a5d5fb4b33af8e5f">
+      <data key="d0">document</data>
+      <data key="d1">Mani Kumar Thapa vs State Of Sikkim</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2002-08-19</data>
+    </node>
+    <node id="family::family-898201ce369a805c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a6aa042ca337af37">
+      <data key="d0">document</data>
+      <data key="d1">National Power Transmission ... vs Corporate Executive Association Of ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1992-03-13</data>
+    </node>
+    <node id="family::family-dd926ff7c064dd5d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a8815849f4219ae0">
+      <data key="d0">document</data>
+      <data key="d1">Jaswant Singh vs The State Of Punjab</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1957-10-25</data>
+    </node>
+    <node id="family::family-08258259dba77e26">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-a9e3f6921f99decc">
+      <data key="d0">document</data>
+      <data key="d1">Krishna Kant Singh @ Baristar Singh vs Sasaram Bhabua Central Coop.Bank ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-02-10</data>
+    </node>
+    <node id="family::family-d0fa1c42a35dfe4d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-aae3de9dab655842">
+      <data key="d0">document</data>
+      <data key="d1">Govt. Of Nct Of Delhi vs Krishan Kumar</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2023-02-17</data>
+    </node>
+    <node id="family::family-92f1b50568e2ae2c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-ab2a746e4d3deaf9">
+      <data key="d0">document</data>
+      <data key="d1">National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-09-18</data>
+    </node>
+    <node id="family::family-43b8968773581a1b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1">
+      <data key="d0">document</data>
+      <data key="d1">Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2021-03-10</data>
+    </node>
+    <node id="family::family-b1735b60abed020d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-ad43fdf0069f307f">
+      <data key="d0">document</data>
+      <data key="d1">Canara Bank vs P.R.N.Upadhyaya &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1998-08-25</data>
+    </node>
+    <node id="family::family-0b08b41fd5416ac2">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-ad7b7755c9765377">
+      <data key="d0">document</data>
+      <data key="d1">Usha Ahuja vs State Of Haryana &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1999-08-24</data>
+    </node>
+    <node id="family::family-14b7a5d1a9640f31">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-af6eccb2791bee1c">
+      <data key="d0">document</data>
+      <data key="d1">State Of Rajasthan &amp; Anr vs Shamsher Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1985-05-01</data>
+    </node>
+    <node id="family::family-5b01a78a69b5b0dc">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-b0097b6454de8926">
+      <data key="d0">document</data>
+      <data key="d1">Boppanna Venkateswaraloo And Others vs Superintendent, Central ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1952-11-24</data>
+    </node>
+    <node id="family::family-33023ba1b0f1decb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-b01e4eb2087795f7">
+      <data key="d0">document</data>
+      <data key="d1">Ongole Ravikanth vs State Of A.P</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-06-17</data>
+    </node>
+    <node id="family::family-5116eb924e92e05d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-b054af6aaabcea54">
+      <data key="d0">document</data>
+      <data key="d1">Pushpendra Kumar Sinha vs The State Of Jharkhand</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2022-08-24</data>
+    </node>
+    <node id="family::family-95ff66ae716a19d3">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-b0fe09ec105e2af7">
+      <data key="d0">document</data>
+      <data key="d1">Collector Of Central Excise, Hyderabad vs Fenoplast (P) Ltd.(1)</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1994-02-22</data>
+    </node>
+    <node id="family::family-4e42902f4c9c316c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-b8b6ca73bc64df23">
+      <data key="d0">document</data>
+      <data key="d1">Aftaruddin(Dead) Rep. Thr. Lrs. vs Ramkrishna Datta Alias Babul Datta</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2017-12-08</data>
+    </node>
+    <node id="family::family-6c659fa7c98f60d1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-b9f78b3e9a415367">
+      <data key="d0">document</data>
+      <data key="d1">Jai Dev Gupta vs State Of Himachal Pradesh &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-09-03</data>
+    </node>
+    <node id="family::family-d689ed2b1a5122bc">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-badd704fa4c165f4">
+      <data key="d0">document</data>
+      <data key="d1">Central Bank Of India vs Ravindra &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-05-07</data>
+    </node>
+    <node id="sc-bb8a46fc76b55876">
+      <data key="d0">document</data>
+      <data key="d1">Sebi vs Akshya Infrastructure Pvt.Ltd</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2014-04-25</data>
+    </node>
+    <node id="family::family-7c7d8e6b9a152e61">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-bc16a238af94de98">
+      <data key="d0">document</data>
+      <data key="d1">Md.Ankoos &amp; Ors vs Pub.Pros.High Court Of A.P. Hyderabad</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-11-06</data>
+    </node>
+    <node id="family::family-72b48eb59cef68fb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-bc89bd32cd29067b">
+      <data key="d0">document</data>
+      <data key="d1">University Grants Commission &amp; Anr vs Neha Anil Bobde(Gadekar)</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2013-09-19</data>
+    </node>
+    <node id="family::family-1b1132c962cb677c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-be066178a8837370">
+      <data key="d0">document</data>
+      <data key="d1">Commissioner Of Income-Tax vs Assam Frontier Tea Ltd.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2001-10-16</data>
+    </node>
+    <node id="family::family-dd198b27667f1a6a">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-be3a73f3012233ce">
+      <data key="d0">document</data>
+      <data key="d1">Union Of India &amp; Ors vs Ajit Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2013-04-02</data>
+    </node>
+    <node id="family::family-4613c089285be463">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-bec88fc1a11ac879">
+      <data key="d0">document</data>
+      <data key="d1">The State Of West Bengal And Others vs Naba Kumar Seal</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1960-08-29</data>
+    </node>
+    <node id="family::family-d80bc02f5841bba2">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c10748af633937a3">
+      <data key="d0">document</data>
+      <data key="d1">Union Of India &amp; Anr vs P.V.Hariharan &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-03-12</data>
+    </node>
+    <node id="family::family-6b6400fc5120e9e5">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c3143b794b15a00a">
+      <data key="d0">document</data>
+      <data key="d1">Uttar Pradesh Public Service ... vs Surendra Kumar</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2018-11-22</data>
+    </node>
+    <node id="family::family-446e43245b7fb04e">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c3a5bc2ef42ce65e">
+      <data key="d0">document</data>
+      <data key="d1">Pawan Kumar @ Monu Mittal vs State Of U.P. &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2015-03-11</data>
+    </node>
+    <node id="family::family-1550bf593cef4f4c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c42275c1de924a19">
+      <data key="d0">document</data>
+      <data key="d1">Shantaben vs National Power Transport</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2019-03-06</data>
+    </node>
+    <node id="family::family-e381ffc59be0b441">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c6ddde029707a5e4">
+      <data key="d0">document</data>
+      <data key="d1">Darshan Singh &amp; Ors vs State Of Haryana</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-08-30</data>
+    </node>
+    <node id="family::family-79c1b2cc59ec01f1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c73270211798ec6e">
+      <data key="d0">document</data>
+      <data key="d1">Prabhakaran vs State Of Kerala</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2007-06-21</data>
+    </node>
+    <node id="family::family-a8d5e1e61cbff630">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c885dee5abc11b4e">
+      <data key="d0">document</data>
+      <data key="d1">The Govt. Of Andhra Pradesh, ... vs B. Ashok Kumar</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-04-28</data>
+    </node>
+    <node id="family::family-e6a2c576976f3cea">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c8b020bf27b1629a">
+      <data key="d0">document</data>
+      <data key="d1">R. Varadarajan vs Thirumangai Naidu &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-05-05</data>
+    </node>
+    <node id="family::family-3d0fdf2d97c7e457">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c99fe723734e332b">
+      <data key="d0">document</data>
+      <data key="d1">Delhi Fin. Corpn. And Anr. vs Rajiv Anand And Ors.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2004-03-24</data>
+    </node>
+    <node id="family::family-a5bb2ef3487392d4">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-c9e3cd8aff1778f3">
+      <data key="d0">document</data>
+      <data key="d1">Bank Of India And Anr. vs Bank Of India Officers' Association And ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-02-20</data>
+    </node>
+    <node id="family::family-270bd5b6cf93ed7f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cb3188b9b1d47cf4">
+      <data key="d0">document</data>
+      <data key="d1">Chetan vs State Of Karnataka</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2025-05-30</data>
+    </node>
+    <node id="family::family-aa92b41d34cc56fe">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cb514d60880f97d1">
+      <data key="d0">document</data>
+      <data key="d1">State Bank Of Bikaner &amp; Jaipur &amp; Others vs Jag Mohan Lal</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1988-09-13</data>
+    </node>
+    <node id="family::family-1ea8043ee2fc19ac">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cc1d7c77acf5f08c">
+      <data key="d0">document</data>
+      <data key="d1">Maniklal Jain &amp; Ors vs State Of M.P</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2011-07-14</data>
+    </node>
+    <node id="family::family-a01c0f9b96e878ff">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-ccd80ef386cb3238">
+      <data key="d0">document</data>
+      <data key="d1">K. R. C. S. Balakrishna Chetty &amp; Sons &amp; Co vs The State Of Madras</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1960-11-29</data>
+    </node>
+    <node id="family::family-35fea3f1e94d1395">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cda23a965265eca6">
+      <data key="d0">document</data>
+      <data key="d1">K.K. Modi vs K.N. Modi &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1998-02-04</data>
+    </node>
+    <node id="family::family-e0cdeae6b5697a21">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cee56dbcffc25572">
+      <data key="d0">document</data>
+      <data key="d1">M.G. Pandke And Others vs Municipal Council, Hinganghat, Dist. ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1992-09-09</data>
+    </node>
+    <node id="family::family-2638be88ade54e91">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cf338d30644c6dd6">
+      <data key="d0">document</data>
+      <data key="d1">P Bandopadhya . vs Union Of India</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2019-03-15</data>
+    </node>
+    <node id="family::family-f88499ecbfccc1a0">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cfa7f5bb44d427fb">
+      <data key="d0">document</data>
+      <data key="d1">Union Of India &amp; Ors vs Centre For</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2012-02-02</data>
+    </node>
+    <node id="family::family-80aa1a79910b1c5a">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-cfcdca7344c4dff1">
+      <data key="d0">document</data>
+      <data key="d1">Union Of India (Uoi) vs Shri Avtar Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2006-07-18</data>
+    </node>
+    <node id="family::family-c72cfdea72eb5d56">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d0bcfb03eca67a4a">
+      <data key="d0">document</data>
+      <data key="d1">Orissa Concrete And Allied Industries ... vs State Of Chhattisgarh And Ors.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2003-04-02</data>
+    </node>
+    <node id="family::family-52918b8b9a4776e9">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d15055f9fe06b22f">
+      <data key="d0">document</data>
+      <data key="d1">Sachchidanand Gupta ''Sachchey'' vs State Of U.P Thr Chief Secretary And Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2016-01-28</data>
+    </node>
+    <node id="family::family-542f30beb15ea807">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d23901aaee6e01cd">
+      <data key="d0">document</data>
+      <data key="d1">M/S. C.S. Company &amp; Ors vs Kerala State Electricity Board</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1996-10-29</data>
+    </node>
+    <node id="family::family-970d070da4f30e7d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d3ea0c802db5c7b7">
+      <data key="d0">document</data>
+      <data key="d1">Deepak Gaba vs State Of Uttar Pradesh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2023-01-02</data>
+    </node>
+    <node id="family::family-c22f38fe36792af1">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d49d61fc4803b680">
+      <data key="d0">document</data>
+      <data key="d1">Chairman &amp; M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders &amp; ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2004-01-05</data>
+    </node>
+    <node id="family::family-599e74d157f47006">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918">
+      <data key="d0">document</data>
+      <data key="d1">Seth Balgopal Das vs The State Of U.P. &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1976-04-08</data>
+    </node>
+    <node id="family::family-1501ab0f1920b1ac">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d66523f43dc503da">
+      <data key="d0">document</data>
+      <data key="d1">Subhash Chand vs State Of Haryana &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2010-12-16</data>
+    </node>
+    <node id="family::family-97b93abff47270dd">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d6fd1552c4194125">
+      <data key="d0">document</data>
+      <data key="d1">Shyamdeo Pd. Singh vs Nawal Kishore Yadav</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2000-08-28</data>
+    </node>
+    <node id="family::family-fac3c794eb3f6327">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-d7db8b9f7bc8cbb2">
+      <data key="d0">document</data>
+      <data key="d1">Soma Suresh Kumar vs Government Of Andhra Pradesh &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2013-09-12</data>
+    </node>
+    <node id="family::family-4476441500ea02bc">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-da665960dda3434a">
+      <data key="d0">document</data>
+      <data key="d1">Sahakari Khand Udyog Mandal Ltd vs Commissioner Of Central Excise And ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2005-03-09</data>
+    </node>
+    <node id="family::family-95023dce1e2dbf83">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-dafc4b9835ab75c3">
+      <data key="d0">document</data>
+      <data key="d1">M/S. Tata Iron &amp; Steel Co. Ltd vs The Workmen &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1972-05-05</data>
+    </node>
+    <node id="family::family-c5ff09c38146696d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-dbf4fc5fb3102d53">
+      <data key="d0">document</data>
+      <data key="d1">S.S. Bhola &amp; Ors vs B.D. Sardana &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-07-11</data>
+    </node>
+    <node id="family::family-453a93da9f09fcc6">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-dc50696b7d88392f">
+      <data key="d0">document</data>
+      <data key="d1">M/S. A-One Granites vs State Of U.P. &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2001-02-16</data>
+    </node>
+    <node id="family::family-775b0a0316124d07">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-dcdde7cdaf854a66">
+      <data key="d0">document</data>
+      <data key="d1">Pradeep Nikanth Paturkar vs S. Ramamurthi And Others</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1992-03-24</data>
+    </node>
+    <node id="family::family-34db1be3a15550ff">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-dd0668ed6ac0c7c3">
+      <data key="d0">document</data>
+      <data key="d1">State Of Orissa vs Sukru Gouda</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-12-16</data>
+    </node>
+    <node id="family::family-8974f61243a1aef8">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-de22d7dba5aa7280">
+      <data key="d0">document</data>
+      <data key="d1">Chairman Administrative Committee Up vs Jagpal Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2021-03-23</data>
+    </node>
+    <node id="family::family-15f10dfc53f9e112">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-de4ad3ab9559af02">
+      <data key="d0">document</data>
+      <data key="d1">Rupa Rani Rakshit &amp; Ors vs Jharkhand Gramin Bank &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-11-24</data>
+    </node>
+    <node id="family::family-8396439a79319d82">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-dfb88702703481b6">
+      <data key="d0">document</data>
+      <data key="d1">Digi Cable Network (India) Pvt. Ltd. vs Union Of India</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2019-01-07</data>
+    </node>
+    <node id="family::family-56a1becab132c4f4">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e007c7d160daf0cf">
+      <data key="d0">document</data>
+      <data key="d1">Math Sauna And Ors vs Kedar Nath @ Uma Shankar &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1981-09-04</data>
+    </node>
+    <node id="family::family-a6274a8482f9e168">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e091b892fd595c25">
+      <data key="d0">document</data>
+      <data key="d1">Girdhari Lal Gupta vs D.H. Mehta And Anr.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1971-02-18</data>
+    </node>
+    <node id="family::family-b4a0b64629bcf133">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e0d3efc5c258bc2d">
+      <data key="d0">document</data>
+      <data key="d1">Pallav Sheth vs Canara Bank</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2016-04-13</data>
+    </node>
+    <node id="family::family-27b651da0daa5e5d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e29c5c3c6a6d49ea">
+      <data key="d0">document</data>
+      <data key="d1">Union Of India &amp; Ors vs Sterlite Industries (India) Ltd &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-09-03</data>
+    </node>
+    <node id="family::family-9bae708c3b1a86c8">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e33527bc07342672">
+      <data key="d0">document</data>
+      <data key="d1">Manoranjana Sinh @ Gupta vs Central Bureau Of Investigation</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2017-02-06</data>
+    </node>
+    <node id="family::family-f5da632b00b0825d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e57931378c6cd71c">
+      <data key="d0">document</data>
+      <data key="d1">Manik Das And Ors vs State Of Assam</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2007-05-31</data>
+    </node>
+    <node id="family::family-ee75b1a39d96a8c9">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e5d38b7e10ede3d0">
+      <data key="d0">document</data>
+      <data key="d1">Bhadar Ram (D) Thr. Lrs. vs Jassa Ram .</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2022-01-05</data>
+    </node>
+    <node id="family::family-61776e27323e9675">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e7bc5e7e7f383acd">
+      <data key="d0">document</data>
+      <data key="d1">Raju @ Rajendrarajya A Alias Raju vs State Of Maharashtra</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1997-10-22</data>
+    </node>
+    <node id="family::family-21ea9bf701aae16c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e81b93f8b137786f">
+      <data key="d0">document</data>
+      <data key="d1">Joint Council Of Bus Syndicate And Ors. vs Union Of India (Uoi) And Ors. And ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1991-08-14</data>
+    </node>
+    <node id="family::family-4793c52af1950f3d">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-e821279055922c34">
+      <data key="d0">document</data>
+      <data key="d1">Parminder Singh vs New India Assurance Company Ltd.</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2019-07-01</data>
+    </node>
+    <node id="family::family-c61c9a2c08d2f9fe">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-ead4f86284c3d632">
+      <data key="d0">document</data>
+      <data key="d1">Durga vs Milkhi Ram</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1969-01-16</data>
+    </node>
+    <node id="family::family-460b9b054eb4f773">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-eca0bff456758075">
+      <data key="d0">document</data>
+      <data key="d1">Sri Ram Ram Narain Medhi vs The State Of Bombay(And Connected ...</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1958-11-18</data>
+    </node>
+    <node id="family::family-e20f301de167279f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-ecc0963c99634a31">
+      <data key="d0">document</data>
+      <data key="d1">Union Of India vs Paul Nanickan And Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2003-10-13</data>
+    </node>
+    <node id="family::family-888c5626a78b6f9a">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-ee8007ded5bad133">
+      <data key="d0">document</data>
+      <data key="d1">Commr.Of Cen.Exc.Faridabad vs M/S Food &amp; Healthcaare Specialit.&amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2012-02-13</data>
+    </node>
+    <node id="family::family-15eab486c7006cdc">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-eeb77cf166077664">
+      <data key="d0">document</data>
+      <data key="d1">Syed Peda Aowila vs Public Prosecutor, High Court Of A.P</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2008-06-13</data>
+    </node>
+    <node id="family::family-3d09c0411b933ec3">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-efbf193a24e75f12">
+      <data key="d0">document</data>
+      <data key="d1">R.L. Kalathia &amp; Co vs State Of Gujarat</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2011-01-14</data>
+    </node>
+    <node id="family::family-b8beb9d864ac80cb">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-f0f102bf1167f038">
+      <data key="d0">document</data>
+      <data key="d1">Joseph Johan Peter Sandy vs Veronica Thomas Rajkumar &amp; Anr</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2013-03-12</data>
+    </node>
+    <node id="family::family-0170a3a6988bf14a">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf">
+      <data key="d0">document</data>
+      <data key="d1">State Of Uttar Pradesh &amp; Anr vs Anand Swarup</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1973-11-06</data>
+    </node>
+    <node id="family::family-7d68891e3ba6244c">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-f381cb8bcde0bd6c">
+      <data key="d0">document</data>
+      <data key="d1">State Of Kerala vs C.A.Jabbar</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2009-05-01</data>
+    </node>
+    <node id="family::family-28f0cb679ae45e15">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-f62189e6648a7486">
+      <data key="d0">document</data>
+      <data key="d1">Delhi Development Authority vs Rajender Singh</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2023-02-24</data>
+    </node>
+    <node id="family::family-cdfcd2a2b1359087">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-f779aac6b4d00d4a">
+      <data key="d0">document</data>
+      <data key="d1">Khardah Company Ltd vs Raymon &amp; Co. (India) Private, Ltd</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1962-05-04</data>
+    </node>
+    <node id="family::family-5051b78ed81fd246">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-f9bbfd4e011b6326">
+      <data key="d0">document</data>
+      <data key="d1">Dineshbhai Chandubhai Patel vs The State Of Gujarat</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2018-01-05</data>
+    </node>
+    <node id="family::family-a26bf535442071f2">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-fa4530cbd5f1c29a">
+      <data key="d0">document</data>
+      <data key="d1">Md Zamil Ahmed vs State Of Bihar &amp; Ors</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2016-05-05</data>
+    </node>
+    <node id="family::family-caec33f132176981">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-fa47e23a048822b7">
+      <data key="d0">document</data>
+      <data key="d1">Chhagan Dame vs The State Of Gujarat</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1993-03-23</data>
+    </node>
+    <node id="family::family-8a300abe0ccf047f">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-fb51913248bb8089">
+      <data key="d0">document</data>
+      <data key="d1">Rajeswari Chandrasekar Ganesh vs The State Of Tamil Nadu</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2022-07-14</data>
+    </node>
+    <node id="family::family-f5f3180d0ed28bed">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-fb5de8824bdf3fbf">
+      <data key="d0">document</data>
+      <data key="d1">Shiv Dayal Shrivastava vs Union Of India(Uoi)</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1984-02-07</data>
+    </node>
+    <node id="family::family-f9fd7f0b03016127">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-fbe5315b0e321695">
+      <data key="d0">document</data>
+      <data key="d1">Rampal Pithwa Rahidas And Ors. vs State Of Maharashtra</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1989-03-01</data>
+    </node>
+    <node id="family::family-b05bec1fdaec293b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-fd3ffa5f4f8b0112">
+      <data key="d0">document</data>
+      <data key="d1">The State Of Bombay vs Saubhagchand M. Doshi</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">1957-09-25</data>
+    </node>
+    <node id="family::family-c35ef6b31af7a22b">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-fe54c077efe58bec">
+      <data key="d0">document</data>
+      <data key="d1">V.N. Ratheesh vs State Of Kerala</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2006-07-06</data>
+    </node>
+    <node id="family::family-190a6e673f57dd04">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="sc-feb704db27e2584d">
+      <data key="d0">document</data>
+      <data key="d1">Aryavrat Gramin Bank vs Vijay Shankar Shukla</data>
+      <data key="d2">judgment</data>
+      <data key="d3">Supreme Court of India</data>
+      <data key="d4">2007-09-20</data>
+    </node>
+    <node id="family::family-a603961db744b2b7">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="statute-arbitration-extract">
+      <data key="d0">document</data>
+      <data key="d1">Arbitration and Conciliation Act, 1996 - supplied pages 9-10</data>
+      <data key="d2">statutory_extract</data>
+      <data key="d3" />
+      <data key="d4" />
+    </node>
+    <node id="family::statute-arbitration-extract">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="type::statutory_extract">
+      <data key="d0">document_type</data>
+    </node>
+    <node id="statute-contract-extract">
+      <data key="d0">document</data>
+      <data key="d1">Indian Contract Act, 1872 - supplied pages 29-32</data>
+      <data key="d2">statutory_extract</data>
+      <data key="d3" />
+      <data key="d4" />
+    </node>
+    <node id="family::statute-contract-extract">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="statute-limitation-extract">
+      <data key="d0">document</data>
+      <data key="d1">Limitation Act, 1963 - supplied page 10</data>
+      <data key="d2">statutory_extract</data>
+      <data key="d3" />
+      <data key="d4" />
+    </node>
+    <node id="family::statute-limitation-extract">
+      <data key="d0">case_family</data>
+    </node>
+    <node id="citation::19701scr928">
+      <data key="d0">citation_alias</data>
+    </node>
+    <edge source="sc-012e230ed552c956" target="family::family-c571e9f6cbbf53eb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-012e230ed552c956" target="court::Supreme Court of India">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="sc-012e230ed552c956" target="type::judgment">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-02cb57b113ddae02">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-03d72be4fab2889e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-04aa1bcb8d622040">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-053834f2b5372087">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-05ba6395aafad5d9">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-063a67367afddce7">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-06e98281786c17f0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-073574ab2cfb2aae">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-0db03f48d24ec189">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-0e410fd32f88f37a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-0e96f9608e11acb1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-0ec834ea4103d039">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-0edf5ac18a05548e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1092492e858b2ace">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-10cf092d7ab21198">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-121050e87c0964eb">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-122e8bffe47141a6">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-12c2883efa0b77c4">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-12cb93e0f0bcbd28">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-12cdd066553770a3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-135197778d294a19">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-136cc12d6adecfe4">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-14016f7bd976de2b">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1547e33699e24c0a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-169e9596b5d8ba4a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-178004e364ede1c0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-17f25b146e024a1d">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1834b6bd92570f3f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1960f26d3bf0e07d">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1b274f17b9d58518">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1cb9c27fb7eb900f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1da184e935e6e527">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1de9278f634d1c5c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1ec802041ee41294">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-1efc9b85b708eafe">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2051a6773037da41">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-20b8205f2493d30c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-21e75a2f99f45d2b">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-22401d5b3dc3d213">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2438a5933b0f5db1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-26a337c9b53ca89f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-26aa2adfaf277f30">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-26e80994d2da2feb">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2844eb1ef658b157">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-297ba067389dcb58">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2a0201a6338e4e2f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2a075babd77bd9db">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2a265e44ec2ea1e3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2b3e2b5c6ec9be76">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2b81e6d39b3451b3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2d3414eba53966c4">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-2d4273484f64a479">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-34cf2d9d6f1b0f8b">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-354d1a8b8e2589ce">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-358df3d6a9c07d49">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-3654c4d3fa93d4e0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-37df8697744a7654">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-381db82d6650ddac">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-3a198d7584b7545f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-3b2d22cf8b9a21df">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-3b64a42b7b85a81f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-3b7650ffed923dad">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-3ba986ebae54f908">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-3d1c9536d8a3cea7">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-40a1fbc7a3ad7960">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-41661940a7a83d7e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-42506a862dfcd5c0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-42b9b347d56b24dd">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-43060627b0d7036c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-430cbbfc8b684cc6">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-432f0dc2e8c9e8d7">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-43ccc98208e4efed">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4410cd6b41ac8e02">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-446023d711218a86">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-447ad839663d4c81">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-45e5c37cca63743f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-46177ea269acd6e5">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-47ef6a394bc14324">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-489a41bc1d709516">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-491652019c7805b9">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-49675dacf74aceb9">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4ac8e2ee879b7a76">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4b46818ade686364">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4baca4dc8846854a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4c4284c9c3e39208">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4c8cace8cb9f9370">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4ce7ce195c885463">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4e616e891a724755">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-4fc4925dc9342cd1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-51146cb6f2d4a901">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-522c4e8ebed0b815">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-52db978f071281c1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-54f916645c0d5bcb">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-556f92287b650943">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-55e8b8c461ddc63e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-5822ab75c111fb07">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-5b4ae2bc6f0275a1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-6131dc71b666e8d9">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-63668197c74aa708">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-649bcb272dd36a69">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-64aee658f87c97d9">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-6bad088d09bc41c0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-6c774abd9f389916">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-6d3bed30d71b7af9">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-6e67584e2c0476ab">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-71a194b827fe7b96">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-72640f65edb3c317">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-737608da632f41d1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-73f8e5040cbd8f39">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-74f1b1c23655d62b">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-7835dd492dc29ea8">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-796c056cd27c4167">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-7999f6858ead3c76">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-79a891c57de78137">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-7d10951f74793108">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-7e4e483983b04ca5">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-7eef5ddd467efa71">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-80c1d776f0a6abcd">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-841115f3402044c3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-848108945888821c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-86d9d750cf82d93e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-86e9022359dc9d22">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-887310f2dedf93c5">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8ae59f167058b911">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8b297da4fe15b962">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8b9e5a05744ade23">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8c23f0e01f50ed3a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8dc1834aef48911f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8e7a4911b7f0afcb">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8ee974432a0f79f8">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-8fcec41b4f558d04">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-90582fc2ad6db247">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-906aa2ec9b8dc3e1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-907a771e392fee2e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-926aac1e61c2f92a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-94205463079cfd7d">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-946c937036e385c0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-9542537a407d3e83">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-9675015a9a3e2793">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-96d91d8dae4d3b09">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-97030ed89bea713d">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-98c46cba27e0e078">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-992b890930eeaa89">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-9d4b1622c4a5b360">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-9db6504df9ff1220">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-9de7c5544a4ee0aa">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a046ebbcd23379ee">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a0a27618ff179612">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a135668a5eb32df6">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a2ed0c333c005b26">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a5d5fb4b33af8e5f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a6aa042ca337af37">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a8815849f4219ae0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-a9e3f6921f99decc">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-aae3de9dab655842">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-ab2a746e4d3deaf9">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-abaf0e20b5b849c1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-ad43fdf0069f307f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-ad7b7755c9765377">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-af6eccb2791bee1c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-b0097b6454de8926">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-b01e4eb2087795f7">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-b054af6aaabcea54">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-b0fe09ec105e2af7">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-b8b6ca73bc64df23">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-b9f78b3e9a415367">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-badd704fa4c165f4">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-bb8a46fc76b55876">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-bc16a238af94de98">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-bc89bd32cd29067b">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-be066178a8837370">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-be3a73f3012233ce">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-bec88fc1a11ac879">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c10748af633937a3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c3143b794b15a00a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c3a5bc2ef42ce65e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c42275c1de924a19">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c6ddde029707a5e4">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c73270211798ec6e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c885dee5abc11b4e">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c8b020bf27b1629a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c99fe723734e332b">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-c9e3cd8aff1778f3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cb3188b9b1d47cf4">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cb514d60880f97d1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cc1d7c77acf5f08c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-ccd80ef386cb3238">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cda23a965265eca6">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cee56dbcffc25572">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cf338d30644c6dd6">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cfa7f5bb44d427fb">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-cfcdca7344c4dff1">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d0bcfb03eca67a4a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d15055f9fe06b22f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d23901aaee6e01cd">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d3ea0c802db5c7b7">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d49d61fc4803b680">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d5bf9a61399ba918">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d66523f43dc503da">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d6fd1552c4194125">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-d7db8b9f7bc8cbb2">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-da665960dda3434a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-dafc4b9835ab75c3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-dbf4fc5fb3102d53">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-dc50696b7d88392f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-dcdde7cdaf854a66">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-dd0668ed6ac0c7c3">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-de22d7dba5aa7280">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-de4ad3ab9559af02">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-dfb88702703481b6">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e007c7d160daf0cf">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e091b892fd595c25">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e0d3efc5c258bc2d">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e29c5c3c6a6d49ea">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e33527bc07342672">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e57931378c6cd71c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e5d38b7e10ede3d0">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e7bc5e7e7f383acd">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e81b93f8b137786f">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-e821279055922c34">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-ead4f86284c3d632">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-eca0bff456758075">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-ecc0963c99634a31">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-ee8007ded5bad133">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-eeb77cf166077664">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-efbf193a24e75f12">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-f0f102bf1167f038">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-f28f8bd84b889bdf">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-f381cb8bcde0bd6c">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-f62189e6648a7486">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-f779aac6b4d00d4a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-f9bbfd4e011b6326">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-fa4530cbd5f1c29a">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-fa47e23a048822b7">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-fb51913248bb8089">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-fb5de8824bdf3fbf">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-fbe5315b0e321695">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-fd3ffa5f4f8b0112">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-fe54c077efe58bec">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="court::Supreme Court of India" target="sc-feb704db27e2584d">
+      <data key="d5">decided_by</data>
+    </edge>
+    <edge source="type::judgment" target="sc-02cb57b113ddae02">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-03d72be4fab2889e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-04aa1bcb8d622040">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-053834f2b5372087">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-05ba6395aafad5d9">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-063a67367afddce7">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-06e98281786c17f0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-073574ab2cfb2aae">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-0db03f48d24ec189">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-0e410fd32f88f37a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-0e96f9608e11acb1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-0ec834ea4103d039">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-0edf5ac18a05548e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1092492e858b2ace">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-10cf092d7ab21198">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-121050e87c0964eb">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-122e8bffe47141a6">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-12c2883efa0b77c4">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-12cb93e0f0bcbd28">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-12cdd066553770a3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-135197778d294a19">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-136cc12d6adecfe4">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-14016f7bd976de2b">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1547e33699e24c0a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-169e9596b5d8ba4a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-178004e364ede1c0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-17f25b146e024a1d">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1834b6bd92570f3f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1960f26d3bf0e07d">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1b274f17b9d58518">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1cb9c27fb7eb900f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1da184e935e6e527">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1de9278f634d1c5c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1ec802041ee41294">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-1efc9b85b708eafe">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2051a6773037da41">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-20b8205f2493d30c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-21e75a2f99f45d2b">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-22401d5b3dc3d213">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2438a5933b0f5db1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-26a337c9b53ca89f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-26aa2adfaf277f30">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-26e80994d2da2feb">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2844eb1ef658b157">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-297ba067389dcb58">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2a0201a6338e4e2f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2a075babd77bd9db">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2a265e44ec2ea1e3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2b3e2b5c6ec9be76">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2b81e6d39b3451b3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2d3414eba53966c4">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-2d4273484f64a479">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-34cf2d9d6f1b0f8b">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-354d1a8b8e2589ce">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-358df3d6a9c07d49">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-3654c4d3fa93d4e0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-37df8697744a7654">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-381db82d6650ddac">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-3a198d7584b7545f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-3b2d22cf8b9a21df">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-3b64a42b7b85a81f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-3b7650ffed923dad">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-3ba986ebae54f908">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-3d1c9536d8a3cea7">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-40a1fbc7a3ad7960">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-41661940a7a83d7e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-42506a862dfcd5c0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-42b9b347d56b24dd">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-43060627b0d7036c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-430cbbfc8b684cc6">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-432f0dc2e8c9e8d7">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-43ccc98208e4efed">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4410cd6b41ac8e02">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-446023d711218a86">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-447ad839663d4c81">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-45e5c37cca63743f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-46177ea269acd6e5">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-47ef6a394bc14324">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-489a41bc1d709516">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-491652019c7805b9">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-49675dacf74aceb9">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4ac8e2ee879b7a76">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4b46818ade686364">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4baca4dc8846854a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4c4284c9c3e39208">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4c8cace8cb9f9370">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4ce7ce195c885463">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4e616e891a724755">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-4fc4925dc9342cd1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-51146cb6f2d4a901">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-522c4e8ebed0b815">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-52db978f071281c1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-54f916645c0d5bcb">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-556f92287b650943">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-55e8b8c461ddc63e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-5822ab75c111fb07">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-5b4ae2bc6f0275a1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-6131dc71b666e8d9">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-63668197c74aa708">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-649bcb272dd36a69">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-64aee658f87c97d9">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-6bad088d09bc41c0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-6c774abd9f389916">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-6d3bed30d71b7af9">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-6e67584e2c0476ab">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-71a194b827fe7b96">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-72640f65edb3c317">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-737608da632f41d1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-73f8e5040cbd8f39">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-74f1b1c23655d62b">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-7835dd492dc29ea8">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-796c056cd27c4167">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-7999f6858ead3c76">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-79a891c57de78137">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-7d10951f74793108">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-7e4e483983b04ca5">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-7eef5ddd467efa71">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-80c1d776f0a6abcd">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-841115f3402044c3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-848108945888821c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-86d9d750cf82d93e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-86e9022359dc9d22">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-887310f2dedf93c5">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8ae59f167058b911">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8b297da4fe15b962">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8b9e5a05744ade23">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8c23f0e01f50ed3a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8dc1834aef48911f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8e7a4911b7f0afcb">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8ee974432a0f79f8">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-8fcec41b4f558d04">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-90582fc2ad6db247">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-906aa2ec9b8dc3e1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-907a771e392fee2e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-926aac1e61c2f92a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-94205463079cfd7d">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-946c937036e385c0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-9542537a407d3e83">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-9675015a9a3e2793">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-96d91d8dae4d3b09">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-97030ed89bea713d">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-98c46cba27e0e078">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-992b890930eeaa89">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-9d4b1622c4a5b360">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-9db6504df9ff1220">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-9de7c5544a4ee0aa">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a046ebbcd23379ee">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a0a27618ff179612">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a135668a5eb32df6">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a2ed0c333c005b26">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a5d5fb4b33af8e5f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a6aa042ca337af37">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a8815849f4219ae0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-a9e3f6921f99decc">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-aae3de9dab655842">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-ab2a746e4d3deaf9">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-abaf0e20b5b849c1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-ad43fdf0069f307f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-ad7b7755c9765377">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-af6eccb2791bee1c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-b0097b6454de8926">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-b01e4eb2087795f7">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-b054af6aaabcea54">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-b0fe09ec105e2af7">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-b8b6ca73bc64df23">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-b9f78b3e9a415367">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-badd704fa4c165f4">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-bb8a46fc76b55876">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-bc16a238af94de98">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-bc89bd32cd29067b">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-be066178a8837370">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-be3a73f3012233ce">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-bec88fc1a11ac879">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c10748af633937a3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c3143b794b15a00a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c3a5bc2ef42ce65e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c42275c1de924a19">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c6ddde029707a5e4">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c73270211798ec6e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c885dee5abc11b4e">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c8b020bf27b1629a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c99fe723734e332b">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-c9e3cd8aff1778f3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cb3188b9b1d47cf4">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cb514d60880f97d1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cc1d7c77acf5f08c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-ccd80ef386cb3238">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cda23a965265eca6">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cee56dbcffc25572">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cf338d30644c6dd6">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cfa7f5bb44d427fb">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-cfcdca7344c4dff1">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d0bcfb03eca67a4a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d15055f9fe06b22f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d23901aaee6e01cd">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d3ea0c802db5c7b7">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d49d61fc4803b680">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d5bf9a61399ba918">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d66523f43dc503da">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d6fd1552c4194125">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-d7db8b9f7bc8cbb2">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-da665960dda3434a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-dafc4b9835ab75c3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-dbf4fc5fb3102d53">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-dc50696b7d88392f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-dcdde7cdaf854a66">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-dd0668ed6ac0c7c3">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-de22d7dba5aa7280">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-de4ad3ab9559af02">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-dfb88702703481b6">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e007c7d160daf0cf">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e091b892fd595c25">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e0d3efc5c258bc2d">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e29c5c3c6a6d49ea">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e33527bc07342672">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e57931378c6cd71c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e5d38b7e10ede3d0">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e7bc5e7e7f383acd">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e81b93f8b137786f">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-e821279055922c34">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-ead4f86284c3d632">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-eca0bff456758075">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-ecc0963c99634a31">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-ee8007ded5bad133">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-eeb77cf166077664">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-efbf193a24e75f12">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-f0f102bf1167f038">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-f28f8bd84b889bdf">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-f381cb8bcde0bd6c">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-f62189e6648a7486">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-f779aac6b4d00d4a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-f9bbfd4e011b6326">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-fa4530cbd5f1c29a">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-fa47e23a048822b7">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-fb51913248bb8089">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-fb5de8824bdf3fbf">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-fbe5315b0e321695">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-fd3ffa5f4f8b0112">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-fe54c077efe58bec">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::judgment" target="sc-feb704db27e2584d">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="sc-02cb57b113ddae02" target="family::family-33e1f2303dc90777">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-03d72be4fab2889e" target="family::family-8af613e8043afb21">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-04aa1bcb8d622040" target="family::family-944b723c7f066c92">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-053834f2b5372087" target="family::family-4e655fc38bcb1296">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-05ba6395aafad5d9" target="family::family-b25b63a33569035a">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-063a67367afddce7" target="family::family-13fa51170921fcb7">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-06e98281786c17f0" target="family::family-91d96c2fa6dbc7fc">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-073574ab2cfb2aae" target="family::family-61f4da31d9d2d326">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-0db03f48d24ec189" target="family::family-84338703393c6925">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-0e410fd32f88f37a" target="family::family-c81860873d9aa7cf">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-0e96f9608e11acb1" target="family::family-afd8043f688b4e50">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-0ec834ea4103d039" target="family::family-373b4df3a16327d6">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-0edf5ac18a05548e" target="family::family-4b871fdcad340555">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1092492e858b2ace" target="family::family-477ff05ee4f654cb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-10cf092d7ab21198" target="family::family-b1350036e3e1e211">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-121050e87c0964eb" target="family::family-6e808f497e685df6">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-122e8bffe47141a6" target="family::family-4190836a91a18b26">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-12c2883efa0b77c4" target="family::family-d978821fc08970e4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-12cb93e0f0bcbd28" target="family::family-1af65b5a2ce293cd">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-12cdd066553770a3" target="family::family-e48976dafd3838e8">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-135197778d294a19" target="family::family-e92d50130991c259">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-136cc12d6adecfe4" target="family::family-dacf4706b6cc6916">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-14016f7bd976de2b" target="family::family-3d9288f151ca8788">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1547e33699e24c0a" target="family::family-062006e9b68eb783">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-169e9596b5d8ba4a" target="family::family-cd0652461d7c9736">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-178004e364ede1c0" target="family::family-04ccc1243f7da3bf">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-17f25b146e024a1d" target="family::family-38a580fc1458b546">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1834b6bd92570f3f" target="family::family-447313ed3f5100bf">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1960f26d3bf0e07d" target="family::family-93fb8b66bfe033f8">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1b274f17b9d58518" target="family::family-24c10e53ca5af7af">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1cb9c27fb7eb900f" target="family::family-07ff3d2d8155b53c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1da184e935e6e527" target="family::family-be3d05702483b2ff">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1de9278f634d1c5c" target="family::family-cbd21ae74d7a7188">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1ec802041ee41294" target="family::family-204a1bdc9cbf1225">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-1efc9b85b708eafe" target="family::family-8222d07868ebbbaa">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2051a6773037da41" target="family::family-4c1f0295a5111ad8">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-20b8205f2493d30c" target="family::family-282ac0dbe7850928">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="family::family-282ac0dbe7850928" target="sc-907a771e392fee2e">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="family::family-282ac0dbe7850928" target="sc-badd704fa4c165f4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-21e75a2f99f45d2b" target="family::family-4b8e5e3ccae6b48a">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-22401d5b3dc3d213" target="family::family-e586a7ef98e016c2">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2438a5933b0f5db1" target="family::family-9eae361f9632a3ef">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-26a337c9b53ca89f" target="family::family-db098eeb45088985">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-26aa2adfaf277f30" target="family::family-0c1ed13a09bc2452">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-26aa2adfaf277f30" target="citation::19701scr928">
+      <data key="d5">has_citation_alias</data>
+    </edge>
+    <edge source="family::family-0c1ed13a09bc2452" target="sc-7e4e483983b04ca5">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-26e80994d2da2feb" target="family::family-6838e0e047a31409">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2844eb1ef658b157" target="family::family-04bc7115a5805daf">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-297ba067389dcb58" target="family::family-c9eae3239a87094f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2a0201a6338e4e2f" target="family::family-8d7e404719b57e7b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2a075babd77bd9db" target="family::family-d7cbcdbc6bf5e965">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2a265e44ec2ea1e3" target="family::family-2c6fd4e65916aba4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2b3e2b5c6ec9be76" target="family::family-efe5bbcaad291d87">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2b81e6d39b3451b3" target="family::family-c05fc5abaaa2c70a">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2d3414eba53966c4" target="family::family-9ff5358b456ee369">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-2d4273484f64a479" target="family::family-9ab573f6204a16d3">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-34cf2d9d6f1b0f8b" target="family::family-149012d07f6d84a6">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-354d1a8b8e2589ce" target="family::family-e448b4f5f71ca7a0">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-358df3d6a9c07d49" target="family::family-635ae406deb13e53">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-3654c4d3fa93d4e0" target="family::family-77f1c853ee754920">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-37df8697744a7654" target="family::family-4ce47585bb5fb558">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-381db82d6650ddac" target="family::family-a064b5f73baa7c54">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-3a198d7584b7545f" target="family::family-de380d5fffdebb98">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-3b2d22cf8b9a21df" target="family::family-d663e2a7703e2580">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-3b64a42b7b85a81f" target="family::family-1969a88ec8d17121">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-3b7650ffed923dad" target="family::family-9f04ace620496435">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-3ba986ebae54f908" target="family::family-e387a0434d57cb4c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-3d1c9536d8a3cea7" target="family::family-6a7c5d0ffbdcff3e">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-40a1fbc7a3ad7960" target="family::family-035bb86749fc2c7b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-41661940a7a83d7e" target="family::family-d9368a55cb49701e">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-42506a862dfcd5c0" target="family::family-fe3b2f067919b0a1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-42b9b347d56b24dd" target="family::family-1949ab53000a610b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-43060627b0d7036c" target="family::family-1f1c29753a9cc539">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-430cbbfc8b684cc6" target="family::family-fe145dcb4ba94819">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-432f0dc2e8c9e8d7" target="family::family-5f11339543f02ed9">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-43ccc98208e4efed" target="family::family-cd6fe3cd22b0ee81">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4410cd6b41ac8e02" target="family::family-1e8eed677114aedb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-446023d711218a86" target="family::family-ad2f0e888862bfde">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-447ad839663d4c81" target="family::family-97d2548b8820f039">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-45e5c37cca63743f" target="family::family-1147a3407225da31">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-46177ea269acd6e5" target="family::family-8bcf69b159bb1266">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-47ef6a394bc14324" target="family::family-697f47e96cb92bf1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-489a41bc1d709516" target="family::family-a54ec977d882dd4c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-491652019c7805b9" target="family::family-d78bd1b405f0bf23">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-49675dacf74aceb9" target="family::family-043cb1a71bebf16e">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4ac8e2ee879b7a76" target="family::family-0c3b5e3b33943795">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4b46818ade686364" target="family::family-702198830cce9d5d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4baca4dc8846854a" target="family::family-f6075be93793d613">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4c4284c9c3e39208" target="family::family-fe403131206b33ed">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4c8cace8cb9f9370" target="family::family-fafe7d6096376d4c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4ce7ce195c885463" target="family::family-6fc05dba668e90d9">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4e616e891a724755" target="family::family-a5543b1234206ae5">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-4fc4925dc9342cd1" target="family::family-ec15b17c893418dc">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-51146cb6f2d4a901" target="family::family-e7d1d0aa129a7da1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-522c4e8ebed0b815" target="family::family-6f7fd1b26ef47455">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-52db978f071281c1" target="family::family-3fb66a970bd0bedb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-54f916645c0d5bcb" target="family::family-edf7803eff9b4c4b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-556f92287b650943" target="family::family-3d0f4d6b9dc33d1f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-55e8b8c461ddc63e" target="family::family-55dae5f33de0f96d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-5822ab75c111fb07" target="family::family-b7e35d91a2226c69">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-5b4ae2bc6f0275a1" target="family::family-11edc6cbca692465">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-6131dc71b666e8d9" target="family::family-5470a8984be538ff">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-63668197c74aa708" target="family::family-4c1f0b0c3734ecf5">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-649bcb272dd36a69" target="family::family-bfe866159cbd524f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-64aee658f87c97d9" target="family::family-02ec2c64ac467217">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-6bad088d09bc41c0" target="family::family-d5356be440a2bd08">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-6c774abd9f389916" target="family::family-047c225382520c13">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-6d3bed30d71b7af9" target="family::family-aa9019c8a9bbe36f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-6e67584e2c0476ab" target="family::family-d431ef773c46bae1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-71a194b827fe7b96" target="family::family-76883bf2854a2208">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-72640f65edb3c317" target="family::family-f4259ab254d9d6b5">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-737608da632f41d1" target="family::family-ab22d093a3039d74">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-73f8e5040cbd8f39" target="family::family-516119d17d5c3806">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-74f1b1c23655d62b" target="family::family-4f8ab34353377c78">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-7835dd492dc29ea8" target="family::family-f006e86bb1af5a8e">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-796c056cd27c4167" target="family::family-48d44e95f30ff85b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-7999f6858ead3c76" target="family::family-3154c93a1c815709">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-79a891c57de78137" target="family::family-1914d06c3ba020e2">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-7d10951f74793108" target="family::family-f886d3900d1edfb8">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-7e4e483983b04ca5" target="citation::19701scr928">
+      <data key="d5">has_citation_alias</data>
+    </edge>
+    <edge source="sc-7eef5ddd467efa71" target="family::family-e9835ee255c1e017">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-80c1d776f0a6abcd" target="family::family-f0caf9530048b9e0">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-841115f3402044c3" target="family::family-94df99f2ae5c3c56">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-848108945888821c" target="family::family-7bbf4b6fb690d0a4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-86d9d750cf82d93e" target="family::family-5ccc5f0658efec4c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-86e9022359dc9d22" target="family::family-846eb56ba43152b7">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-887310f2dedf93c5" target="family::family-66e24210c6a68a87">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8ae59f167058b911" target="family::family-f061f794326c98b1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8b297da4fe15b962" target="family::family-423ae8377f9518c3">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8b9e5a05744ade23" target="family::family-d58cf08d6e348414">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8c23f0e01f50ed3a" target="family::family-492ba2f03805e511">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8dc1834aef48911f" target="family::family-7924c3e82fdc2b42">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8e7a4911b7f0afcb" target="family::family-40d6820c7e465636">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8ee974432a0f79f8" target="family::family-a87146102a3cc8d2">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-8fcec41b4f558d04" target="family::family-bf43129ed0d3f62b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-90582fc2ad6db247" target="family::family-cf204b92478f3470">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-906aa2ec9b8dc3e1" target="family::family-e7ae924eac31501f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-926aac1e61c2f92a" target="family::family-89e8f93779d5081c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-94205463079cfd7d" target="family::family-880e1d76319d2fe7">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-946c937036e385c0" target="family::family-9cf7621a08f2703b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-9542537a407d3e83" target="family::family-21fcce63928df1c0">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-9675015a9a3e2793" target="family::family-9b1785be0ceb062f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-96d91d8dae4d3b09" target="family::family-6838e7bda5c65ea6">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-97030ed89bea713d" target="family::family-6eafeab3088165a4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-98c46cba27e0e078" target="family::family-53abb9342bfa97ba">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-992b890930eeaa89" target="family::family-3dab8ff8d37b63e8">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-9d4b1622c4a5b360" target="family::family-162890838a8ce9b4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-9db6504df9ff1220" target="family::family-74428af6df4b5cf3">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-9de7c5544a4ee0aa" target="family::family-4dde6e1810bfa9bb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a046ebbcd23379ee" target="family::family-418eb6769094038f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a0a27618ff179612" target="family::family-ff04dbdd00df1c0f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a135668a5eb32df6" target="family::family-7081fbc201bac160">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="family::family-a330c08ff684ecce">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a5d5fb4b33af8e5f" target="family::family-898201ce369a805c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a6aa042ca337af37" target="family::family-dd926ff7c064dd5d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a8815849f4219ae0" target="family::family-08258259dba77e26">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-a9e3f6921f99decc" target="family::family-d0fa1c42a35dfe4d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-aae3de9dab655842" target="family::family-92f1b50568e2ae2c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-ab2a746e4d3deaf9" target="family::family-43b8968773581a1b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="family::family-b1735b60abed020d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-ad43fdf0069f307f" target="family::family-0b08b41fd5416ac2">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-ad7b7755c9765377" target="family::family-14b7a5d1a9640f31">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-af6eccb2791bee1c" target="family::family-5b01a78a69b5b0dc">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-b0097b6454de8926" target="family::family-33023ba1b0f1decb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-b01e4eb2087795f7" target="family::family-5116eb924e92e05d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-b054af6aaabcea54" target="family::family-95ff66ae716a19d3">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-b0fe09ec105e2af7" target="family::family-4e42902f4c9c316c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-b8b6ca73bc64df23" target="family::family-6c659fa7c98f60d1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-b9f78b3e9a415367" target="family::family-d689ed2b1a5122bc">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-bb8a46fc76b55876" target="family::family-7c7d8e6b9a152e61">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-bc16a238af94de98" target="family::family-72b48eb59cef68fb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-bc89bd32cd29067b" target="family::family-1b1132c962cb677c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-be066178a8837370" target="family::family-dd198b27667f1a6a">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-be3a73f3012233ce" target="family::family-4613c089285be463">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-bec88fc1a11ac879" target="family::family-d80bc02f5841bba2">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c10748af633937a3" target="family::family-6b6400fc5120e9e5">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c3143b794b15a00a" target="family::family-446e43245b7fb04e">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c3a5bc2ef42ce65e" target="family::family-1550bf593cef4f4c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c42275c1de924a19" target="family::family-e381ffc59be0b441">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c6ddde029707a5e4" target="family::family-79c1b2cc59ec01f1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c73270211798ec6e" target="family::family-a8d5e1e61cbff630">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c885dee5abc11b4e" target="family::family-e6a2c576976f3cea">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c8b020bf27b1629a" target="family::family-3d0fdf2d97c7e457">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c99fe723734e332b" target="family::family-a5bb2ef3487392d4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-c9e3cd8aff1778f3" target="family::family-270bd5b6cf93ed7f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cb3188b9b1d47cf4" target="family::family-aa92b41d34cc56fe">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cb514d60880f97d1" target="family::family-1ea8043ee2fc19ac">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cc1d7c77acf5f08c" target="family::family-a01c0f9b96e878ff">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-ccd80ef386cb3238" target="family::family-35fea3f1e94d1395">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cda23a965265eca6" target="family::family-e0cdeae6b5697a21">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cee56dbcffc25572" target="family::family-2638be88ade54e91">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cf338d30644c6dd6" target="family::family-f88499ecbfccc1a0">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cfa7f5bb44d427fb" target="family::family-80aa1a79910b1c5a">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-cfcdca7344c4dff1" target="family::family-c72cfdea72eb5d56">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d0bcfb03eca67a4a" target="family::family-52918b8b9a4776e9">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d15055f9fe06b22f" target="family::family-542f30beb15ea807">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d23901aaee6e01cd" target="family::family-970d070da4f30e7d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d3ea0c802db5c7b7" target="family::family-c22f38fe36792af1">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d49d61fc4803b680" target="family::family-599e74d157f47006">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d5bf9a61399ba918" target="family::family-1501ab0f1920b1ac">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d66523f43dc503da" target="family::family-97b93abff47270dd">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d6fd1552c4194125" target="family::family-fac3c794eb3f6327">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-d7db8b9f7bc8cbb2" target="family::family-4476441500ea02bc">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-da665960dda3434a" target="family::family-95023dce1e2dbf83">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-dafc4b9835ab75c3" target="family::family-c5ff09c38146696d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-dbf4fc5fb3102d53" target="family::family-453a93da9f09fcc6">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-dc50696b7d88392f" target="family::family-775b0a0316124d07">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-dcdde7cdaf854a66" target="family::family-34db1be3a15550ff">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-dd0668ed6ac0c7c3" target="family::family-8974f61243a1aef8">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-de22d7dba5aa7280" target="family::family-15f10dfc53f9e112">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-de4ad3ab9559af02" target="family::family-8396439a79319d82">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-dfb88702703481b6" target="family::family-56a1becab132c4f4">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e007c7d160daf0cf" target="family::family-a6274a8482f9e168">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e091b892fd595c25" target="family::family-b4a0b64629bcf133">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e0d3efc5c258bc2d" target="family::family-27b651da0daa5e5d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e29c5c3c6a6d49ea" target="family::family-9bae708c3b1a86c8">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e33527bc07342672" target="family::family-f5da632b00b0825d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e57931378c6cd71c" target="family::family-ee75b1a39d96a8c9">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e5d38b7e10ede3d0" target="family::family-61776e27323e9675">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e7bc5e7e7f383acd" target="family::family-21ea9bf701aae16c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e81b93f8b137786f" target="family::family-4793c52af1950f3d">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-e821279055922c34" target="family::family-c61c9a2c08d2f9fe">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-ead4f86284c3d632" target="family::family-460b9b054eb4f773">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-eca0bff456758075" target="family::family-e20f301de167279f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-ecc0963c99634a31" target="family::family-888c5626a78b6f9a">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-ee8007ded5bad133" target="family::family-15eab486c7006cdc">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-eeb77cf166077664" target="family::family-3d09c0411b933ec3">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-efbf193a24e75f12" target="family::family-b8beb9d864ac80cb">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-f0f102bf1167f038" target="family::family-0170a3a6988bf14a">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="family::family-7d68891e3ba6244c">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-f381cb8bcde0bd6c" target="family::family-28f0cb679ae45e15">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-f62189e6648a7486" target="family::family-cdfcd2a2b1359087">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-f779aac6b4d00d4a" target="family::family-5051b78ed81fd246">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-f9bbfd4e011b6326" target="family::family-a26bf535442071f2">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-fa4530cbd5f1c29a" target="family::family-caec33f132176981">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-fa47e23a048822b7" target="family::family-8a300abe0ccf047f">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-fb51913248bb8089" target="family::family-f5f3180d0ed28bed">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-fb5de8824bdf3fbf" target="family::family-f9fd7f0b03016127">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-fbe5315b0e321695" target="family::family-b05bec1fdaec293b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-fd3ffa5f4f8b0112" target="family::family-c35ef6b31af7a22b">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-fe54c077efe58bec" target="family::family-190a6e673f57dd04">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="sc-feb704db27e2584d" target="family::family-a603961db744b2b7">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="statute-arbitration-extract" target="family::statute-arbitration-extract">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="statute-arbitration-extract" target="type::statutory_extract">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::statutory_extract" target="statute-contract-extract">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="type::statutory_extract" target="statute-limitation-extract">
+      <data key="d5">has_document_type</data>
+    </edge>
+    <edge source="statute-contract-extract" target="family::statute-contract-extract">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+    <edge source="statute-limitation-extract" target="family::statute-limitation-extract">
+      <data key="d5">belongs_to_family</data>
+    </edge>
+  </graph>
+</graphml>
